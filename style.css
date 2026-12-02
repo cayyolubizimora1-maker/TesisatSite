@@ -205,11 +205,11 @@ a:hover { color: var(--red); text-decoration-thickness: 2px; }
   transition: opacity 0.4s, transform 0.4s var(--ease-out);
 }
 /* Üzerine gelince (ya da klavyeyle seçince) kaçak durur */
-.drips { transition: opacity 0.25s ease; }
+.drips { transition: opacity 0.2s ease, visibility 0.2s; }
 .leak:hover .drips,
-.leak:focus-within .drips { opacity: 0; }          /* havadaki damlalar da silinir */
+.leak:focus-within .drips { opacity: 0; visibility: hidden; }   /* havadaki damlalar da silinir */
 .leak:hover .drips i,
-.leak:focus-within .drips i { animation-play-state: paused; }
+.leak:focus-within .drips i { animation: none; }
 .leak:hover::after,
 .leak:focus-within::after { opacity: 0; transform: scaleX(0.3); }
 
