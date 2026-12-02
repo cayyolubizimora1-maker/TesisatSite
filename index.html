@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bizim Ora Tesisat | Çayyolu Su Tesisatı, Elektrik ve Su Arıtma | 7/24</title>
-  <meta name="description" content="Çayyolu Bizimora Tesisat: su tesisatı, elektrik, su arıtma, kombi bakımı, kollektör değişimi ve gömme rezervuar tamiri. 20 yılı aşkın tecrübe, 7/24 servis. Ercan Usta: 0536 664 44 96">
+  <title>Bizim Ora Tesisat | Çayyolu Su Tesisatı, Su Kaçağı Tespiti, Elektrik | 7/24</title>
+  <meta name="description" content="Çayyolu Bizimora Tesisat: termal kamera ile su kaçağı tespiti, makineyle tıkanıklık açma, elektrik arızaları, demir tesisatın plastik tesisatla değişimi, kombi bakımı ve su arıtma. 20 yılı aşkın tecrübe, 7/24 servis.">
   <meta name="theme-color" content="#13285c">
 
   <!-- Paylaşıldığında (WhatsApp, Instagram vb.) görünen önizleme -->
@@ -12,9 +12,10 @@
   <meta property="og:locale" content="tr_TR">
   <meta property="og:title" content="Bizim Ora Tesisat | Çayyolu, 7/24">
   <meta property="og:description" content="Su tesisatı, elektrik ve su arıtma. 20 yılı aşkın tecrübe. Ercan Usta: 0536 664 44 96">
-  <meta property="og:image" content="images/dukkan.jpg">
+  <meta property="og:image" content="images/logo.png">
 
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="images/favicon-64.png" type="image/png">
+  <link rel="apple-touch-icon" href="images/logo-180.png">
 
   <!-- Yazı tipleri: Barlow Condensed (dükkân tabelası gibi başlıklar), Barlow (metin) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -30,6 +31,7 @@
     "@type": ["Plumber", "Electrician"],
     "name": "Çayyolu Bizimora Tesisat",
     "alternateName": "Bizim Ora Tesisat",
+    "logo": "images/logo.png",
     "image": "images/dukkan.jpg",
     "telephone": "+90 536 664 44 96",
     "address": {
@@ -47,7 +49,10 @@
       "opens": "00:00",
       "closes": "23:59"
     },
-    "employee": { "@type": "Person", "name": "Ercan Keçelioğlu" },
+    "employee": [
+      { "@type": "Person", "name": "Ercan Keçelioğlu", "jobTitle": "Tesisat ve elektrik ustası", "telephone": "+90 536 664 44 96", "alumniOf": "Akdeniz Üniversitesi" },
+      { "@type": "Person", "name": "Çağdaş Keçelioğlu", "jobTitle": "Elektrik-Elektronik Mühendisi", "telephone": "+90 537 847 72 99", "alumniOf": "Beykent Üniversitesi" }
+    ],
     "sameAs": ["https://www.instagram.com/bizimoratesisat_cayyolu/"]
   }
   </script>
@@ -58,27 +63,30 @@
   <!-- ============ ÜST MENÜ ============ -->
   <header class="site-header">
     <div class="container header-inner">
-      <a class="wordmark" href="#giris" aria-label="Bizim Ora Tesisat, ana sayfa">
-        <span class="wm-red">Bizim Ora</span>
-        <span class="wm-navy">Tesisat</span>
+      <a class="brand" href="#giris" aria-label="Bizim Ora Tesisat, ana sayfa">
+        <img class="brand-logo" src="images/logo-180.png" alt="" width="52" height="52">
+        <span class="wordmark"><span class="wm-red">Bizim Ora</span> <span class="wm-navy">Tesisat</span></span>
       </a>
 
       <nav id="site-nav" class="site-nav" aria-label="Ana menü">
         <a href="#hizmetler">Hizmetler</a>
         <a href="#islerimiz">İşlerimiz</a>
+        <a href="#ekibimiz">Ekibimiz</a>
         <a href="#hakkimizda">Hakkımızda</a>
         <a href="#iletisim">İletişim</a>
       </nav>
 
       <a class="btn btn-red header-call" href="tel:+905366644496">
-        <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
-        <span class="header-call-text">0536 664 44 96</span>
+        <svg class="icon ring" aria-hidden="true"><use href="#i-phone"/></svg>
+        <span>0536 664 44 96</span>
       </a>
 
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Menüyü aç">
         <span class="menu-toggle-bars" aria-hidden="true"></span>
       </button>
     </div>
+    <!-- Sayfa kaydırıldıkça suyla dolan boru -->
+    <div class="pipe" aria-hidden="true"><span class="pipe-fill"></span></div>
   </header>
 
   <main id="icerik">
@@ -87,7 +95,7 @@
     <section id="giris" class="hero">
       <div class="container hero-grid">
         <div class="hero-text">
-          <ul class="hero-badges">
+          <ul class="hero-badges intro">
             <li class="badge-open"><span class="dot" aria-hidden="true"></span>7/24 açık</li>
             <li>
               <a href="https://www.google.com/maps/search/?api=1&amp;query=%C3%87ayyolu+Bizimora+Tesisat" target="_blank" rel="noopener">
@@ -97,78 +105,194 @@
             </li>
           </ul>
 
-          <h1>Çayyolu'nda su tesisatı, elektrik ve su arıtma</h1>
-          <p class="lead">20 yılı aşkın tecrübeyle Ercan Usta ve ekibi, ev ve iş yerlerine 7 gün 24 saat servis veriyor.</p>
+          <h1>
+            <span class="line"><span>Çayyolu'nda</span></span>
+            <span class="line"><span>su tesisatı,</span></span>
+            <span class="line"><span>elektrik ve</span></span>
+            <span class="line"><span>su arıtma</span></span>
+          </h1>
 
-          <div class="hero-actions">
-            <a class="btn btn-red btn-large" href="tel:+905366644496">
-              <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+          <p class="rotator intro" aria-live="polite">
+            <span class="rotator-word" data-words="Su kaçağı tespiti|Tıkanıklık açma|Elektrik arızası|Tesisat yenileme|Kombi bakımı">Su kaçağı tespiti</span>
+            <span class="rotator-rest">için 7/24 buradayız.</span>
+          </p>
+          <p class="lead intro">20 yılı aşkın tecrübesiyle Ercan Usta ve elektrik-elektronik mühendisi oğlu Çağdaş Keçelioğlu, ev ve iş yerlerine 7 gün 24 saat servis veriyor.</p>
+
+          <div class="hero-actions intro">
+            <span class="leak"><a class="btn btn-red btn-large" href="tel:+905366644496">
+              <svg class="icon ring" aria-hidden="true"><use href="#i-phone"/></svg>
               Hemen arayın: 0536 664 44 96
-            </a>
-            <a class="btn btn-wa btn-large" href="https://wa.me/905366644496?text=Merhaba%20Ercan%20Usta%2C%20bir%20i%C5%9F%20i%C3%A7in%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">
+            </a><span class="drips" aria-hidden="true"><i></i><i></i><i></i></span></span>
+            <span class="leak"><a class="btn btn-wa btn-large" href="https://wa.me/905366644496?text=Merhaba%20Ercan%20Usta%2C%20bir%20i%C5%9F%20i%C3%A7in%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">
               <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
               WhatsApp'tan yazın
-            </a>
+            </a><span class="drips" aria-hidden="true"><i></i><i></i><i></i></span></span>
           </div>
         </div>
 
-        <figure class="hero-photo">
-          <img src="images/ercan-usta.jpg" alt="Ercan Usta, Turkuaz AVM'deki dükkânında" width="1000" height="1333">
-          <figcaption>Ercan Usta</figcaption>
-        </figure>
+        <!-- Baba ve oğul: yavaşça geçiş yapan fotoğraflar -->
+        <div class="hero-visual intro-photo">
+          <div class="slides" aria-roledescription="slayt gösterisi" aria-label="Ekibimiz">
+            <figure class="slide is-active">
+              <img src="images/ercan-usta.jpg" alt="Ercan Usta, Turkuaz AVM'deki dükkânında" width="1000" height="1333">
+              <figcaption><strong>Ercan Usta</strong><span>Tesisat ustası, 20+ yıl</span></figcaption>
+            </figure>
+            <figure class="slide">
+              <img src="images/muhendis.jpg" alt="Çağdaş Keçelioğlu, bir köprü inşaatında" width="912" height="864">
+              <figcaption><strong>Çağdaş Keçelioğlu</strong><span>Elektrik-Elektronik Mühendisi</span></figcaption>
+            </figure>
+          </div>
+          <div class="slide-controls">
+            <button type="button" class="slide-dot is-active" aria-label="Ercan Usta'nın fotoğrafı" aria-pressed="true"></button>
+            <button type="button" class="slide-dot" aria-label="Çağdaş Keçelioğlu'nun fotoğrafı" aria-pressed="false"></button>
+            <button type="button" class="slide-pause" aria-label="Geçişi durdur"><span aria-hidden="true"></span></button>
+          </div>
+          <img class="hero-sticker" src="images/logo.png" alt="Bizim Ora Tesisat logosu" width="180" height="180">
+        </div>
       </div>
+
+      <!-- Girişin altındaki dalgalar -->
+      <svg class="waves" viewBox="0 0 1440 120" preserveAspectRatio="none" aria-hidden="true">
+        <path class="wave w1" d="M0 60c120 30 240 30 360 0s240-30 360 0 240 30 360 0 240-30 360 0 240 30 360 0 240-30 360 0v60H0Z"/>
+        <path class="wave w2" d="M0 75c120 25 240 25 360 0s240-25 360 0 240 25 360 0 240-25 360 0 240 25 360 0 240-25 360 0v45H0Z"/>
+        <path class="wave w3" d="M0 90c120 18 240 18 360 0s240-18 360 0 240 18 360 0 240-18 360 0 240 18 360 0 240-18 360 0v30H0Z"/>
+      </svg>
     </section>
 
-    <!-- Slogan bandı -->
-    <div class="slogan" role="note">
-      <div class="container"><p>İşimiz sağlam, hizmetimiz rahat!</p></div>
+    <!-- Kayan yazı bandı -->
+    <div class="ticker" aria-label="İşimiz sağlam, hizmetimiz rahat! Su tesisatı, elektrik, su arıtma, 7/24 servis.">
+      <div class="ticker-track" aria-hidden="true">
+        <span>İşimiz sağlam, hizmetimiz rahat!</span><svg class="t-icon"><use href="#i-drop"/></svg>
+        <span>Su tesisatı</span><svg class="t-icon"><use href="#i-bolt"/></svg>
+        <span>Elektrik</span><svg class="t-icon"><use href="#i-filter"/></svg>
+        <span>Su arıtma</span><svg class="t-icon"><use href="#i-drop"/></svg>
+        <span>7/24 servis</span><svg class="t-icon"><use href="#i-bolt"/></svg>
+        <span>İşimiz sağlam, hizmetimiz rahat!</span><svg class="t-icon"><use href="#i-drop"/></svg>
+        <span>Su tesisatı</span><svg class="t-icon"><use href="#i-bolt"/></svg>
+        <span>Elektrik</span><svg class="t-icon"><use href="#i-filter"/></svg>
+        <span>Su arıtma</span><svg class="t-icon"><use href="#i-drop"/></svg>
+        <span>7/24 servis</span><svg class="t-icon"><use href="#i-bolt"/></svg>
+      </div>
     </div>
 
     <!-- ============ HİZMETLER ============ -->
     <section id="hizmetler" class="section">
       <div class="container">
-        <h2>Hizmetlerimiz</h2>
-        <p class="section-lead">Ev ve iş yerlerinde su, elektrik ve ısıtma sistemleriyle ilgili işler.</p>
+        <h2 class="reveal">Hizmetlerimiz</h2>
+        <p class="section-lead reveal">Ev ve iş yerlerinde su, elektrik ve ısıtma sistemleriyle ilgili her iş.</p>
 
         <ul class="main-services">
-          <li>
-            <svg class="svc-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 5c7 9.5 13 16.6 13 24a13 13 0 0 1-26 0c0-7.4 6-14.5 13-24Z"/><path class="detail" d="M18 31a6 6 0 0 0 6 6"/></svg>
+          <li class="reveal">
+            <svg class="svc-icon anim-drop" viewBox="0 0 48 48" aria-hidden="true"><path class="drop" d="M24 5c7 9.5 13 16.6 13 24a13 13 0 0 1-26 0c0-7.4 6-14.5 13-24Z"/><path class="detail" d="M18 31a6 6 0 0 0 6 6"/></svg>
             <h3>Su tesisatı</h3>
-            <p>Arıza, tamir ve yenileme işleri.</p>
+            <p>Kaçak, tıkanıklık, tamir ve komple yenileme.</p>
           </li>
-          <li>
-            <svg class="svc-icon" viewBox="0 0 48 48" aria-hidden="true"><path d="M27 4 10 27h12l-3 17 19-25H26l1-15Z"/></svg>
+          <li class="reveal">
+            <svg class="svc-icon anim-bolt" viewBox="0 0 48 48" aria-hidden="true"><path d="M27 4 10 27h12l-3 17 19-25H26l1-15Z"/></svg>
             <h3>Elektrik</h3>
-            <p>Ev ve iş yerleri için elektrik işleri.</p>
+            <p>Arıza tespiti ve onarım, mühendis desteğiyle.</p>
           </li>
-          <li>
-            <svg class="svc-icon" viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="8" width="11" height="32" rx="5"/><rect x="28" y="8" width="11" height="32" rx="5"/><path class="detail" d="M14.5 15v18M33.5 15v18"/></svg>
+          <li class="reveal">
+            <svg class="svc-icon anim-filter" viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="8" width="11" height="32" rx="5"/><rect x="28" y="8" width="11" height="32" rx="5"/><circle class="bubble b1" cx="14.5" cy="32" r="1.8"/><circle class="bubble b2" cx="33.5" cy="32" r="1.8"/></svg>
             <h3>Su arıtma</h3>
             <p>Su arıtma sistemleri.</p>
           </li>
         </ul>
 
-        <h3 class="sub-heading">Sık yaptığımız işler</h3>
+        <!-- Ayrıntılı anlatılan uzmanlık alanları -->
+        <div class="specials">
+          <article class="special reveal">
+            <div class="special-art art-leak" aria-hidden="true">
+              <svg viewBox="0 0 160 120">
+                <rect class="pipe-body" x="10" y="52" width="140" height="18" rx="9"/>
+                <path class="leak-drop" d="M80 74c3.5 4.6 6 8 6 11.2a6 6 0 0 1-12 0c0-3.2 2.5-6.6 6-11.2Z"/>
+                <path class="sound s1" d="M58 40a30 30 0 0 1 44 0"/>
+                <path class="sound s2" d="M48 30a44 44 0 0 1 64 0"/>
+                <path class="sound s3" d="M38 20a58 58 0 0 1 84 0"/>
+              </svg>
+            </div>
+            <div class="special-text">
+              <h3>Su kaçağı tespiti</h3>
+              <p>Kaçağın yerini kırmadan önce cihazlarla buluyoruz. Böylece sadece gereken yer açılıyor, gereksiz kırım ve masraf en aza iniyor.</p>
+              <ul class="tools">
+                <li><strong>Termal kamera:</strong> Duvar ve zemin içindeki sıcak su borularında ısı farkını görüntüler.</li>
+                <li><strong>Dinleme cihazı:</strong> Borudan kaçan suyun sesini duvarın ya da zeminin içinden yakalar.</li>
+                <li><strong>Basınç testi:</strong> Tesisatta kaçak olup olmadığını ve hangi hatta olduğunu ortaya koyar.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="special reveal">
+            <div class="special-art art-clog" aria-hidden="true">
+              <svg viewBox="0 0 160 120">
+                <path class="drain" d="M20 30h70a20 20 0 0 1 20 20v60"/>
+                <g class="auger"><path d="M100 46c8 0 8 8 0 8s-8 8 0 8 8 8 0 8-8 8 0 8 8 8 0 8"/></g>
+                <circle class="clog-bit c1" cx="58" cy="30" r="5"/>
+                <circle class="clog-bit c2" cx="70" cy="30" r="4"/>
+              </svg>
+            </div>
+            <div class="special-text">
+              <h3>Makineyle tıkanıklık açma</h3>
+              <p>Lavabo, banyo ve mutfak giderleri, tuvalet ve ana hat tıkanıklıklarını profesyonel makineyle açıyoruz. Makine borunun içindeki birikintiyi parçalayarak temizler; kimyasal kullanmaya gerek kalmaz.</p>
+            </div>
+          </article>
+
+          <article class="special reveal">
+            <div class="special-art art-electric" aria-hidden="true">
+              <svg viewBox="0 0 160 120">
+                <rect class="panel" x="45" y="12" width="70" height="96" rx="8"/>
+                <rect class="breaker" x="57" y="26" width="14" height="24" rx="3"/>
+                <rect class="breaker" x="89" y="26" width="14" height="24" rx="3"/>
+                <rect class="breaker" x="57" y="62" width="14" height="24" rx="3"/>
+                <rect class="breaker flip" x="89" y="62" width="14" height="24" rx="3"/>
+                <path class="spark" d="M132 30l-10 16h8l-5 14 13-18h-8l4-12Z"/>
+              </svg>
+            </div>
+            <div class="special-text">
+              <h3>Elektrik arızaları</h3>
+              <p>Sigorta atması, çalışmayan priz ve anahtarlar, aydınlatma ve kaçak akım sorunları. Arızanın kaynağını bulup güvenli şekilde gideriyoruz. Ekibimizde elektrik-elektronik mühendisi Çağdaş Keçelioğlu da var.</p>
+            </div>
+          </article>
+
+          <article class="special reveal">
+            <div class="special-art art-renew" aria-hidden="true">
+              <svg viewBox="0 0 160 120">
+                <rect class="old-pipe" x="10" y="34" width="140" height="18" rx="9"/>
+                <circle class="rust r1" cx="40" cy="43" r="4"/>
+                <circle class="rust r2" cx="78" cy="40" r="3"/>
+                <circle class="rust r3" cx="118" cy="45" r="4"/>
+                <rect class="new-pipe" x="10" y="68" width="140" height="18" rx="9"/>
+                <path class="flow" d="M18 77h124"/>
+              </svg>
+            </div>
+            <div class="special-text">
+              <h3>Demir tesisatın plastik tesisatla değişimi</h3>
+              <p>Eski binalardaki demir borular zamanla içten paslanır, daralır ve patlama riski taşır. Evinizdeki eski, paslı demir tesisatı komple plastik tesisatla değiştiriyoruz. Plastik borular paslanmaz; su daha temiz ve rahat akar.</p>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="sub-heading reveal">Diğer işlerimiz</h3>
         <ul class="jobs">
-          <li>
+          <li class="reveal">
             <h4>Kombi bakımı</h4>
             <p>Kış gelmeden yapılan bakım, daha güvenli, daha verimli ve kesintisiz bir ısınma sağlar.</p>
           </li>
-          <li>
+          <li class="reveal">
             <h4>Kalorifer kollektör değişimi</h4>
             <p>Eski ve yıpranmış kollektörü yenileyerek sistemin daha düzenli ve verimli çalışmasına yardımcı oluyoruz.</p>
           </li>
-          <li>
+          <li class="reveal">
             <h4>Gömme rezervuar tamiri</h4>
             <p>Şamandıra gibi iş takımı arızalarına yerinde müdahale ediyor, tamirden sonra kontrolünü yapıyoruz.</p>
           </li>
-          <li>
+          <li class="reveal">
             <h4>Hidrofor</h4>
             <p>Hidrofor sistemleriyle ilgili işler.</p>
           </li>
         </ul>
 
-        <div class="services-cta">
+        <div class="services-cta reveal">
           <p>Listede olmayan bir iş mi var? Sormanız yeterli.</p>
           <a class="btn btn-navy" href="tel:+905366644496">
             <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
@@ -183,17 +307,17 @@
          <figure> bloklarından birini kopyalayıp dosya adını ve açıklamayı değiştirin. -->
     <section id="islerimiz" class="section section-gray">
       <div class="container">
-        <h2>Yaptığımız işlerden</h2>
-        <p class="section-lead">Çayyolu ve çevresinde tamamladığımız işlerden birkaç örnek.</p>
+        <h2 class="reveal">Yaptığımız işlerden</h2>
+        <p class="section-lead reveal">Çayyolu ve çevresinde tamamladığımız işlerden birkaç örnek.</p>
 
         <div class="work">
-          <article class="work-item work-before-after">
+          <article class="work-item work-before-after reveal">
             <div class="ba">
               <figure>
                 <img src="images/kollektor-once.jpg" alt="Kalorifer kollektörü, değişimden önce: eski ve yıpranmış borular" loading="lazy" width="386" height="522">
                 <figcaption>Öncesi</figcaption>
               </figure>
-              <figure>
+              <figure class="ba-after">
                 <img src="images/kollektor-sonra.jpg" alt="Kalorifer kollektörü, değişimden sonra: yeni ve düzenli bağlantılar" loading="lazy" width="388" height="522">
                 <figcaption>Sonrası</figcaption>
               </figure>
@@ -202,45 +326,80 @@
             <p>Eski ve yıpranmış kollektörü yenileyerek sistemin daha düzenli ve verimli çalışmasını sağladık.</p>
           </article>
 
-          <article class="work-item">
+          <article class="work-item reveal">
             <figure class="work-photo">
               <img src="images/rezervuar-tamiri-2.jpg" alt="Ercan Usta gömme rezervuarın iş takımını tamir ederken" loading="lazy" width="800" height="1067">
             </figure>
             <h3>Gömme rezervuar iş takımı tamiri</h3>
-            <p>Gömme rezervuarda yaşanan şamandıra arızasına yerinde müdahale ederek tamiri yaptık, rezervuarın düzgün çalıştığını kontrol ettik.</p>
+            <p>Şamandıra arızasına yerinde müdahale ederek tamiri yaptık, rezervuarın düzgün çalıştığını kontrol ettik.</p>
           </article>
         </div>
 
-        <p class="work-more">Daha fazlası için Instagram: <a href="https://www.instagram.com/bizimoratesisat_cayyolu/" target="_blank" rel="noopener">@bizimoratesisat_cayyolu</a></p>
+        <p class="work-more reveal">Daha fazlası için Instagram: <a href="https://www.instagram.com/bizimoratesisat_cayyolu/" target="_blank" rel="noopener">@bizimoratesisat_cayyolu</a></p>
+      </div>
+    </section>
+
+    <!-- ============ EKİBİMİZ ============ -->
+    <section id="ekibimiz" class="section">
+      <div class="container">
+        <h2 class="reveal">Ekibimiz</h2>
+        <p class="section-lead reveal">Usta tecrübesi ve mühendis bilgisi aynı ekipte.</p>
+
+        <div class="team">
+          <article class="member reveal-left">
+            <img src="images/ercan-usta.jpg" alt="Ercan Usta" loading="lazy" width="1000" height="1333">
+            <div class="member-text">
+              <h3>Ercan Usta</h3>
+              <p class="member-role">Ercan Keçelioğlu. Tesisat ve elektrik ustası, 20 yılı aşkın tecrübe.</p>
+              <p class="member-school">Akdeniz Üniversitesi, Teknik Bilimler, Elektrik</p>
+              <a class="btn btn-red" href="tel:+905366644496">
+                <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+                0536 664 44 96
+              </a>
+            </div>
+          </article>
+          <article class="member reveal-right">
+            <img src="images/muhendis.jpg" alt="Çağdaş Keçelioğlu" loading="lazy" width="912" height="864">
+            <div class="member-text">
+              <h3>Çağdaş Keçelioğlu</h3>
+              <p class="member-role">Elektrik-Elektronik Mühendisi</p>
+              <p class="member-school">Beykent Üniversitesi, Elektrik-Elektronik Mühendisliği</p>
+              <a class="btn btn-navy" href="tel:+905378477299">
+                <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+                0537 847 72 99
+              </a>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
     <!-- ============ HAKKIMIZDA ============ -->
-    <section id="hakkimizda" class="section">
+    <section id="hakkimizda" class="section section-gray">
       <div class="container about-grid">
-        <figure class="about-photo">
+        <figure class="about-photo reveal">
           <img src="images/dukkan.jpg" alt="Turkuaz Alışveriş Merkezi'ndeki Bizim Ora Tesisat dükkânı" loading="lazy" width="956" height="700">
         </figure>
 
         <div class="about-text">
-          <h2>Hakkımızda</h2>
-          <p class="about-lead">Bizim Ora Tesisat, Ercan Keçelioğlu'nun, yani Ercan Usta'nın 20 yılı aşkın tecrübesiyle Çayyolu'nda hizmet veriyor.</p>
-          <blockquote>
+          <h2 class="reveal">Hakkımızda</h2>
+          <p class="about-lead reveal">Bizim Ora Tesisat, Ercan Keçelioğlu'nun, yani Ercan Usta'nın 20 yılı aşkın tecrübesiyle Çayyolu'nda hizmet veriyor.</p>
+          <blockquote class="reveal">
             <p>“Yılların deneyimini, güler yüzlü hizmet ve sağlam işçilikle bir araya getiriyoruz. Çünkü bizim için önemli olan sadece işi yapmak değil, işi doğru yapmak.”</p>
           </blockquote>
 
-          <dl class="facts">
-            <div><dt>Tecrübe</dt><dd>20 yılı aşkın</dd></div>
-            <div><dt>Çalışma saatleri</dt><dd>7 gün 24 saat</dd></div>
-            <div><dt>Servis</dt><dd>Ev ve iş yerleri</dd></div>
-            <div><dt>Dükkân</dt><dd>Turkuaz AVM, Çayyolu</dd></div>
+          <dl class="facts reveal">
+            <div><dt>Tecrübe</dt><dd><span class="count" data-to="20">20</span>+ yıl</dd></div>
+            <div><dt>Çalışma saatleri</dt><dd>7/24</dd></div>
+            <div><dt>Google puanı</dt><dd><span class="count" data-to="4.9" data-decimals="1">4,9</span> / 5</dd></div>
+            <div><dt>Google yorumu</dt><dd><span class="count" data-to="87">87</span></dd></div>
           </dl>
 
-          <a class="reviews-link" href="https://www.google.com/maps/search/?api=1&amp;query=%C3%87ayyolu+Bizimora+Tesisat" target="_blank" rel="noopener">
+          <a class="reviews-link reveal" href="https://www.google.com/maps/search/?api=1&amp;query=%C3%87ayyolu+Bizimora+Tesisat" target="_blank" rel="noopener">
             <span class="stars" aria-hidden="true">
               <svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg><svg class="icon"><use href="#i-star"/></svg>
             </span>
-            <span><strong>4,9</strong> puan, 87 Google yorumu. Yorumları Google'da okuyun</span>
+            <span>Yorumları Google'da okuyun</span>
           </a>
         </div>
       </div>
@@ -250,26 +409,32 @@
     <section id="iletisim" class="section section-navy">
       <div class="container contact-grid">
         <div class="contact-text">
-          <h2>Arıza mı var? Hemen arayın.</h2>
-          <p class="section-lead">7 gün 24 saat ulaşabilirsiniz. Çayyolu merkezli çalışıyoruz; Ümitköy, Yaşamkent, Konutkent, İncek gibi çevre semtlere de geliyoruz.</p>
+          <h2 class="reveal">Arıza mı var? Hemen arayın.</h2>
+          <p class="section-lead reveal">7 gün 24 saat ulaşabilirsiniz. Çayyolu merkezli çalışıyoruz; Ümitköy, Yaşamkent, Konutkent, İncek gibi çevre semtlere de geliyoruz.</p>
 
-          <a class="contact-phone" href="tel:+905366644496">
-            <span class="contact-label">Ercan Usta</span>
-            0536 664 44 96
-          </a>
-
-          <div class="contact-actions">
-            <a class="btn btn-red btn-large" href="tel:+905366644496">
-              <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
-              Hemen arayın
+          <div class="phones reveal">
+            <a class="contact-phone" href="tel:+905366644496">
+              <span class="contact-label">Ercan Usta</span>
+              0536 664 44 96
             </a>
-            <a class="btn btn-wa btn-large" href="https://wa.me/905366644496?text=Merhaba%20Ercan%20Usta%2C%20bir%20i%C5%9F%20i%C3%A7in%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">
-              <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
-              WhatsApp
+            <a class="contact-phone contact-phone-2" href="tel:+905378477299">
+              <span class="contact-label">Çağdaş Keçelioğlu, Elektrik-Elektronik Mühendisi</span>
+              0537 847 72 99
             </a>
           </div>
 
-          <ul class="contact-list">
+          <div class="contact-actions reveal">
+            <span class="leak"><a class="btn btn-red btn-large" href="tel:+905366644496">
+              <svg class="icon ring" aria-hidden="true"><use href="#i-phone"/></svg>
+              Hemen arayın
+            </a><span class="drips" aria-hidden="true"><i></i><i></i><i></i></span></span>
+            <span class="leak"><a class="btn btn-wa btn-large" href="https://wa.me/905366644496?text=Merhaba%20Ercan%20Usta%2C%20bir%20i%C5%9F%20i%C3%A7in%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">
+              <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+              WhatsApp
+            </a><span class="drips" aria-hidden="true"><i></i><i></i><i></i></span></span>
+          </div>
+
+          <ul class="contact-list reveal">
             <li>
               <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
               <div>
@@ -288,7 +453,7 @@
           </ul>
         </div>
 
-        <div class="map">
+        <div class="map reveal">
           <iframe
             title="Bizim Ora Tesisat konumu, Google Haritalar"
             src="https://maps.google.com/maps?q=%C3%87ayyolu%20Bizimora%20Tesisat%2C%20Turkuaz%20Al%C4%B1%C5%9Fveri%C5%9F%20Merkezi%2C%20%C3%87ayyolu%2C%20Ankara&amp;z=15&amp;hl=tr&amp;output=embed"
@@ -302,6 +467,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
+      <img src="images/logo-180.png" alt="" width="56" height="56">
       <p>© <span id="yil">2026</span> Bizim Ora Tesisat, Çayyolu / Ankara</p>
       <p><a href="tel:+905366644496">0536 664 44 96</a></p>
     </div>
@@ -310,7 +476,7 @@
   <!-- Telefonda ekranın altında her zaman duran Ara / WhatsApp düğmeleri -->
   <div class="mobile-bar">
     <a class="btn btn-red" href="tel:+905366644496">
-      <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+      <svg class="icon ring" aria-hidden="true"><use href="#i-phone"/></svg>
       Hemen ara
     </a>
     <a class="btn btn-wa" href="https://wa.me/905366644496?text=Merhaba%20Ercan%20Usta%2C%20bir%20i%C5%9F%20i%C3%A7in%20bilgi%20almak%20istiyorum." target="_blank" rel="noopener">
@@ -326,8 +492,14 @@
     <symbol id="i-instagram" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5"/><circle cx="12" cy="12" r="4.1"/><circle cx="17.3" cy="6.7" r=".6" fill="currentColor"/></g></symbol>
     <symbol id="i-pin" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11Z"/><circle cx="12" cy="10" r="2.4"/></g></symbol>
     <symbol id="i-star" viewBox="0 0 24 24"><path fill="currentColor" d="m12 2.8 2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.2l-5.6 3 1.1-6.3-4.6-4.4 6.3-.9L12 2.8Z"/></symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2.5c3.6 4.8 6.5 8.4 6.5 12a6.5 6.5 0 0 1-13 0c0-3.6 2.9-7.2 6.5-12Z"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path fill="currentColor" d="M13.5 2 5 13.5h6L9.5 22 19 9.5h-6L13.5 2Z"/></symbol>
+    <symbol id="i-filter" viewBox="0 0 24 24"><g fill="currentColor"><rect x="4" y="3" width="6" height="18" rx="3"/><rect x="14" y="3" width="6" height="18" rx="3"/></g></symbol>
   </svg>
 
-  <script src="script.js"></script>
+  <!-- Animasyon kütüphanesi (GSAP) sitenin içinde duruyor, dışarıya bağlı değil -->
+  <script src="js/gsap.min.js" defer></script>
+  <script src="js/ScrollTrigger.min.js" defer></script>
+  <script src="script.js" defer></script>
 </body>
 </html>
