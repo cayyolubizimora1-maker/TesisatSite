@@ -111,21 +111,35 @@ window.addEventListener("DOMContentLoaded", () => {
       scrollTrigger: { trigger: document.body, start: "top top", end: "bottom bottom", scrub: 0.3 }
     });
 
-    // Bölümler ekrana girerken yumuşakça belirir
-    gsap.set(".reveal", { autoAlpha: 0, y: 40 });
-    ScrollTrigger.batch(".reveal", {
-      start: "top 88%",
-      once: true,
-      onEnter: (batch) => gsap.to(batch, { autoAlpha: 1, y: 0, duration: 0.8, stagger: 0.12, ease: "power3.out", overwrite: true })
+    // Yardımcı: bir öğe ekrana her girdiğinde (aşağıdan ya da yukarıdan) "oynat",
+    // ekrandan tamamen çıktığında "başa sar". Böylece animasyonlar tekrar tekrar görülür.
+    const onView = (el, play, reset, start = "top 88%") => ScrollTrigger.create({
+      trigger: el, start, end: "bottom top",
+      onEnter: play, onEnterBack: play, onLeave: reset, onLeaveBack: reset
     });
 
-    // Ekip kartları iki yandan gelir
-    gsap.from(".reveal-left", { x: -60, autoAlpha: 0, duration: 1, ease: "power3.out", scrollTrigger: { trigger: ".team", start: "top 80%" } });
-    gsap.from(".reveal-right", { x: 60, autoAlpha: 0, duration: 1, ease: "power3.out", scrollTrigger: { trigger: ".team", start: "top 80%" } });
+    // Bölümler ekrana her girişte yumuşakça belirir
+    gsap.set(".reveal", { autoAlpha: 0, y: 40 });
+    ScrollTrigger.batch(".reveal", {
+      start: "top 92%",
+      end: "bottom top",
+      onEnter: (batch) => gsap.to(batch, { autoAlpha: 1, y: 0, duration: 0.8, stagger: 0.12, ease: "power3.out", overwrite: true }),
+      onEnterBack: (batch) => gsap.to(batch, { autoAlpha: 1, y: 0, duration: 0.8, stagger: 0.12, ease: "power3.out", overwrite: true }),
+      onLeave: (batch) => gsap.set(batch, { autoAlpha: 0, y: 40, overwrite: true }),
+      onLeaveBack: (batch) => gsap.set(batch, { autoAlpha: 0, y: 40, overwrite: true })
+    });
 
-    // Hizmet ikonları ekrana girince bir kez oynar
+    // Ekip kartları her girişte iki yandan gelir
+    gsap.set(".reveal-left", { x: -60, autoAlpha: 0 });
+    gsap.set(".reveal-right", { x: 60, autoAlpha: 0 });
+    onView(".team",
+      () => gsap.to(".reveal-left, .reveal-right", { x: 0, autoAlpha: 1, duration: 1, ease: "power3.out", overwrite: true }),
+      () => { gsap.set(".reveal-left", { x: -60, autoAlpha: 0 }); gsap.set(".reveal-right", { x: 60, autoAlpha: 0 }); },
+      "top 80%");
+
+    // Hizmet ikonları her girişte yeniden oynar
     document.querySelectorAll(".svc-icon").forEach((icon) => {
-      ScrollTrigger.create({ trigger: icon, start: "top 85%", once: true, onEnter: () => icon.classList.add("is-in") });
+      onView(icon, () => icon.classList.add("is-in"), () => icon.classList.remove("is-in"), "top 85%");
     });
 
     // "Sonrası" fotoğrafı kaydırdıkça soldan sağa açılır
@@ -140,18 +154,16 @@ window.addEventListener("DOMContentLoaded", () => {
       scrollTrigger: { trigger: ".about-photo", start: "top bottom", end: "bottom top", scrub: true }
     });
 
-    // Rakamlar sıfırdan sayarak yükselir
+    // Rakamlar her girişte sıfırdan sayarak yükselir
     document.querySelectorAll(".count").forEach((el) => {
       const to = parseFloat(el.dataset.to);
       const decimals = parseInt(el.dataset.decimals || "0", 10);
       const obj = { v: 0 };
-      ScrollTrigger.create({
-        trigger: el, start: "top 90%", once: true,
-        onEnter: () => gsap.to(obj, {
-          v: to, duration: 1.6, ease: "power2.out",
-          onUpdate: () => { el.textContent = obj.v.toFixed(decimals).replace(".", ","); }
-        })
-      });
+      const show = () => { el.textContent = obj.v.toFixed(decimals).replace(".", ","); };
+      onView(el,
+        () => gsap.fromTo(obj, { v: 0 }, { v: to, duration: 1.6, ease: "power2.out", onUpdate: show, overwrite: true }),
+        () => { gsap.killTweensOf(obj); obj.v = 0; show(); },
+        "top 90%");
     });
   });
 
